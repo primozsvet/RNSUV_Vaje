@@ -1,0 +1,52 @@
+/* .login-label {
+    color: green;
+} */
+
+.login-container {
+    padding-top: 3.75rem;
+    padding-bottom: 3.75rem;
+}
+
+.login-title {
+    font-size: 2rem;
+}
+
+.login-label {
+    font-size: 1.1em;
+}
+
+.login-input {
+    font-size: 1.08em;
+}
+
+.login-btn {
+    font-size: 1.08em;
+}
+
+.login-btn {
+    width: 100%;
+}
+
+@media (min-width: 992px) {
+    .login-btn {
+        width: auto;
+    }
+}
+
+@media (max-width: 991.98px) {
+    .login-card {
+        background: transparent !important;
+        border: none !important;
+        box-shadow: none !important;
+    }
+
+    .login-card .card-body {
+        padding: 0 !important;
+    }
+}
+
+a.signup-login-link:hover,
+a.signup-login-link:focus {
+    color: #1D3778 !important;
+    text-decoration: none !important;
+}
