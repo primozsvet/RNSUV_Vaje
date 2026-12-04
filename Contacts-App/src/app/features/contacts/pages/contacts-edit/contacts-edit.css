@@ -1,0 +1,48 @@
+.contact-edit-title {
+    font-size: 2rem;
+}
+
+.contact-edit-label {
+    font-size: 1.1em;
+}
+
+.contact-edit-input {
+    font-size: 1.08em;
+}
+
+.contact-edit-btn {
+    font-size: 1.08em;
+}
+
+.contact-edit-btn {
+    width: 100%;
+}
+
+@media (min-width: 992px) {
+    .contact-edit-btn {
+        width: auto;
+    }
+}
+
+@media (max-width: 991.98px) {
+
+    .contact-edit-root .card {
+        background: transparent !important;
+        border: none !important;
+        box-shadow: none !important;
+    }
+
+    .contact-edit-root .card-body {
+        padding: 0 !important;
+    }
+}
+
+a.back-link:hover,
+a.back-link-link:focus {
+    color: #1D3778 !important;
+    text-decoration: none !important;
+}
+
+.contact-edit-root .back-link {
+    font-size: 1.08em;
+}

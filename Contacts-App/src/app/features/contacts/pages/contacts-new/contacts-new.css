@@ -1,0 +1,47 @@
+.contact-new-title {
+    font-size: 2rem;
+}
+
+.contact-new-label {
+    font-size: 1.1em;
+}
+
+.contact-new-input {
+    font-size: 1.08em;
+}
+
+.contact-new-btn {
+    font-size: 1.08em;
+}
+
+.contact-new-btn {
+    width: 100%;
+}
+
+@media (min-width: 992px) {
+    .contact-new-btn {
+        width: auto;
+    }
+}
+
+@media (max-width: 991.98px) {
+    .contact-new-root .card {
+        background: transparent !important;
+        border: none !important;
+        box-shadow: none !important;
+    }
+
+    .contact-new-root .card-body {
+        padding: 0 !important;
+    }
+}
+
+.contact-new-root .back-link {
+    font-size: 1.08em;
+}
+
+a.back-link:hover,
+a.back-link:focus {
+    color: #1D3778 !important;
+    text-decoration: none !important;
+}

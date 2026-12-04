@@ -1,0 +1,11 @@
+.contact-overview-title {
+    font-size: 2em;
+}
+
+.contact-overview-card {
+    min-height: auto;
+}
+
+.contact-overview-field-hidden {
+    visibility: hidden;
+}

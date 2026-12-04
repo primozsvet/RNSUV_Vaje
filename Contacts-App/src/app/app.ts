@@ -5,9 +5,13 @@ import { RouterOutlet } from '@angular/router';
 import { Header } from './core/layout/header/header';
 import { Footer } from './core/layout/footer/footer';
 import { Login } from './features/auth/pages/login/login';
+import { Signup } from './features/auth/pages/signup/signup';
+import { ContactsOverview } from './features/contacts/pages/contacts-overview/contacts-overview';
+import { ContactsNew } from './features/contacts/pages/contacts-new/contacts-new';
+import { ContactsEdit } from './features/contacts/pages/contacts-edit/contacts-edit';
 
 @Component({
-  imports: [RouterOutlet, Header, Footer, Login],
+  imports: [RouterOutlet, Header, Footer, Login, Signup, ContactsOverview, ContactsNew, ContactsEdit],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',
