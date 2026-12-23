@@ -1,8 +1,9 @@
 import { Component, OnInit } from '@angular/core';
+import { CommonModule } from '@angular/common';
 import { Contact } from '../../models/contact';
 
 @Component({
-  imports: [],
+  imports: [CommonModule],
   selector: 'app-contacts-overview',
   styleUrl: './contacts-overview.css',
   templateUrl: './contacts-overview.html',
@@ -23,6 +24,12 @@ export class ContactsOverview implements OnInit {
 
   public contact1: Contact = new Contact('','','','','');
   public contact2: Contact = new Contact('','','','','');
+
+  public contactClassText1 = {}
+  public contactClassText2 = {}
+
+  public contactClassButton1 = {}
+  public contactClassButton2 = {}
 
   constructor() { }
 
@@ -49,7 +56,27 @@ export class ContactsOverview implements OnInit {
     this.contact2.surname = 'Kralj';
     this.contact2.phone = '+386 31 234 567';
     this.contact2.email = 'bojan.kralj@email.si';
-    this.contact2.company = '';
+
+    this.contactClassText1 = {
+      'faculty-color': this.contact1.company === '',
+      'faculty-color-green': this.contact1.company !== ''
+    }
+
+    this.contactClassText2 = {
+      'faculty-color': this.contact2.company === '',
+      'faculty-color-green': this.contact2.company !== ''
+    }
+
+    this.contactClassButton1 = {
+      'btn-faculty': this.contact1.company === '',
+      'btn-faculty-green': this.contact1.company !== ''
+    }
+
+    this.contactClassButton2 = {
+      'btn-faculty': this.contact2.company === '',
+      'btn-faculty-green': this.contact2.company !== ''
+    }
+
   }
 
   editButton(contact: Contact) {

@@ -11,6 +11,10 @@ body {
     color: #1D3778;
 }
 
+.faculty-color-green {
+    color: #1F6E43;
+}
+
 .btn-faculty {
     --bs-btn-bg: #1D3778;
     --bs-btn-border-color: #1D3778;
@@ -22,4 +26,17 @@ body {
 
     --bs-btn-active-bg: #0F1D40;
     --bs-btn-active-border-color: #0F1D40;
+}
+
+.btn-faculty-green {
+    --bs-btn-bg: #1F6E43;
+    --bs-btn-border-color: #1F6E43;
+    --bs-btn-color: #ffffff;
+
+    --bs-btn-hover-bg: #185835;
+    --bs-btn-hover-border-color: #185835;
+    --bs-btn-hover-color: #ffffff;
+
+    --bs-btn-active-bg: #114026;
+    --bs-btn-active-border-color: #114026;
 }
