@@ -2,6 +2,8 @@ import { Component, OnInit } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { Contact } from '../../models/contact';
 
+import demoContacts from '../../../../../../public/assets/demo/demo-contacts.json';
+
 @Component({
   imports: [CommonModule],
   selector: 'app-contacts-overview',
@@ -22,18 +24,24 @@ export class ContactsOverview implements OnInit {
   public email_2: string = '';
   public company_2: string = ''; */
 
-  public contact1: Contact = new Contact('','','','','');
-  public contact2: Contact = new Contact('','','','','');
+  /* public contact1: Contact = new Contact('','','','','');
+  public contact2: Contact = new Contact('','','','',''); */
 
-  public contactClassText1 = {}
+  public contacts: Contact[] = [];
+
+  /* public contactClassText1 = {}
   public contactClassText2 = {}
 
   public contactClassButton1 = {}
-  public contactClassButton2 = {}
+  public contactClassButton2 = {} */
 
   constructor() { }
 
   ngOnInit(): void {
+
+    this.loadDemoContacts();
+    console.log('Loaded demo contacts:', this.contacts);
+
     /* this.name = 'Ana';
     this.surname = 'Novak';
     this.phone = '+386 40 123 456';
@@ -46,7 +54,7 @@ export class ContactsOverview implements OnInit {
     this.email_2 = 'bojan.kralj@email.si';
     this.company_2 = ''; */
     
-    this.contact1.name = 'Ana';
+    /* this.contact1.name = 'Ana';
     this.contact1.surname = 'Novak';
     this.contact1.phone = '+386 40 123 456';
     this.contact1.email = 'ana.novak@email.si';
@@ -55,9 +63,9 @@ export class ContactsOverview implements OnInit {
     this.contact2.name = 'Bojan';
     this.contact2.surname = 'Kralj';
     this.contact2.phone = '+386 31 234 567';
-    this.contact2.email = 'bojan.kralj@email.si';
+    this.contact2.email = 'bojan.kralj@email.si'; */
 
-    this.contactClassText1 = {
+    /* this.contactClassText1 = {
       'faculty-color': this.contact1.company === '',
       'faculty-color-green': this.contact1.company !== ''
     }
@@ -75,7 +83,7 @@ export class ContactsOverview implements OnInit {
     this.contactClassButton2 = {
       'btn-faculty': this.contact2.company === '',
       'btn-faculty-green': this.contact2.company !== ''
-    }
+    } */
 
   }
 
@@ -97,4 +105,27 @@ export class ContactsOverview implements OnInit {
     alert(text);
   }
 
+  addContactClassText(contact: Contact) {
+    return {
+      'faculty-color': contact.company === '',
+      'faculty-color-green': contact.company !== ''
+    }
+  }
+
+  addContactClassButton(contact: Contact) {
+    return {
+      'btn-faculty': contact.company === '',
+      'btn-faculty-green': contact.company !== ''
+    }
+  }
+
+  private loadDemoContacts() {
+    this.contacts = (demoContacts as any[]).map(obj => new Contact(
+      obj.name || '',
+      obj.surname || '',
+      obj.phone || '',
+      obj.email || '',
+      obj.company || ''
+    ));
+  }
 }
