@@ -18,4 +18,11 @@ import { ContactsEdit } from './features/contacts/pages/contacts-edit/contacts-e
 })
 export class App {
   protected readonly title = signal('Contacts-App');
+
+  public loggedIn: boolean = true;
+
+  public isLoginForm: boolean = false;
+
+  public contactViewMode: string = 'nekaj'; // Mozne vrednosti: overview, new, edit
+
 }

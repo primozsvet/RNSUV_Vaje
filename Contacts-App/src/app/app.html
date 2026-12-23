@@ -1,9 +1,32 @@
-<app-header></app-header>
+@if(loggedIn) {
+    <app-header></app-header> 
+}
 
-<!-- <app-login></app-login> -->
-<!-- <app-signup></app-signup> -->
-<app-contacts-overview></app-contacts-overview>
-<!-- <app-contacts-new></app-contacts-new> -->
-<!-- <app-contacts-edit></app-contacts-edit> -->
+@if(!loggedIn) {
+    @if(isLoginForm) {
+        <app-login></app-login>
+    } @else {
+        <app-signup></app-signup>
+    }
+}
 
-<app-footer></app-footer>
+@if(loggedIn) {
+    @switch (contactViewMode) {
+        @case('overview') {
+            <app-contacts-overview></app-contacts-overview>
+        }
+        @case('new') {
+            <app-contacts-new></app-contacts-new>
+        }
+        @case('edit') {
+            <app-contacts-edit></app-contacts-edit>
+        }
+        @default {
+            <app-contacts-overview></app-contacts-overview>
+        }
+    }
+}
+
+@if(loggedIn) {
+    <app-footer></app-footer>  
+}
